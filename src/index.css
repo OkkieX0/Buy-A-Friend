@@ -1,0 +1,54 @@
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 40;
+  background-color: #151515;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow';
+  font-size: px;
+}
+h1 {
+  color: darkgoldenrod;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow';
+  font-size: 50px;
+}
+h2 {
+  color: burlywood;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow';
+  font-size: 30px;
+}
+span {
+  color: blanchedalmond;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow';
+  font-size: 20px;
+}
+button{
+
+  border:none;
+  font-size: 30px;
+  background-color: transparent;
+  width: 100%;
+  text-align: right;
+  cursor: pointer;
+  color: bisque;
+}
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  max-width: 1024px;
+  margin: 0 auto; 
+}
+.card {
+  border: 1px solid #4b5362;
+  padding: 28px;
+  margin: 10px;
+  background-color: #31363f;
+  border-radius: 10px;
+  min-height: 100px;
+}
+
